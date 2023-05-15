@@ -9,3 +9,6 @@
 | Maintaince | 7 | + | - | drum | + |
 | Space | 9 | 0 | -- | drum | ++ |
 
+## Task justification:
+| Design NO | Objective | Score allocated 
+
