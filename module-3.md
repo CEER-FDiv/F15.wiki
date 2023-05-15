@@ -41,5 +41,15 @@
 | |Cost|-5|As it consist of different features its more costlier than others|
 
 
+## Interaction details
+|User settlement instructional unit| Process indicator unit| Lifting unit|
+|----------------------------------|-----------------------|-------------|
+|Spatial|--|✅|
+|Data|✅|✅|
+|Material|--|--|
+|Energy|✅|✅|
+  
+
+
 
 
