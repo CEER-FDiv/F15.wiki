@@ -8,6 +8,10 @@
 | Ease to use | 8 | - | -- | drum | ++ |
 | Maintaince | 7 | + | - | drum | + |
 | Space | 9 | 0 | -- | drum | ++ |
+| Score(+) || 12 | 0 || 67 |
+| Score(-) ||-12 |-54 || -11 |
+| Total || 0 | -54 || 56 |
+
 
 ## Task justification:
 | Design NO | Objective | Score allocated 
