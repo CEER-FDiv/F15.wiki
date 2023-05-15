@@ -48,6 +48,20 @@
 |Data|✅|✅|
 |Material|--|--|
 |Energy|✅|✅|
+
+|Process indicator unit| User settlement instructional unit | Lifting unit|
+|----------------------|------------------------------------|-------------|
+|Spatial|--|✅|
+|Data|✅|✅|
+|Material|--|--|
+|Energy|✅|✅|
+
+|Lifting unit | User settlement instructional unit | Process indicator unit |
+|-------------|------------------------------------|------------------------|
+|Spatial|✅|✅|
+|Data|✅|✅|
+|Material|--|--|
+|Energy|✅|✅|
   
 
 
