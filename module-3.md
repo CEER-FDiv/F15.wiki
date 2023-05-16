@@ -29,7 +29,7 @@
 | |Cost|-5|Its difficult to install so its cost is more|
 |||||
 |1.|Safety|datum|-|
-| |Ease of use| datum|-|
+| |Easy of use| datum|-|
 | |Installation| datum|-|
 | |Space| datum|-|
 | |Cost| datum|-|
