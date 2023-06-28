@@ -1,1 +1,3 @@
-Welcome to the Engineering exploaration group F-15
+# Welcome 
+# Semiautomatic stair lift machine
+# Mentor:-Shreyas patil
